@@ -1,4 +1,4 @@
-To set up your Flipper Zero and the module firmware, simply follow https://github.com/EstebanFuentealba/MALVEKE-Flipper-Zero/blob/main/webinstaller/README.md .
+To set up your Flipper Zero and the module firmware, simply follow [Web Installer](https://github.com/EstebanFuentealba/MALVEKE-Flipper-Zero/blob/main/webinstaller/README.md) .
 
 This will give you access to the following features:
 
