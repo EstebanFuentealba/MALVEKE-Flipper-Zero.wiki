@@ -21,3 +21,10 @@ Prototype (Sep 2023)
 
 | <img width="633" alt="MALVEKE_PCB_FRONT" src="https://github.com/EstebanFuentealba/MALVEKE-Flipper-Zero/assets/442927/e0c550c6-e545-4f76-8962-0dc6e27b2c58"/>  | <img width="633" alt="MALVEKE_PCB_BACK" src="https://github.com/EstebanFuentealba/MALVEKE-Flipper-Zero/assets/442927/a18f77bc-d211-4de8-8313-f5dc72187498"/>  |
 |---|---|
+
+# Versión 2.5
+Prototype (Nov 2023)
+_Remove dual slot (issue design) and Improvement in link cable connectors._
+| <img width="801" alt="MALVEKE PCB FRONT" src="https://github.com/EstebanFuentealba/MALVEKE-Flipper-Zero/assets/442927/e8774625-2c32-43f4-b332-03e3723e9a72">  | <img width="801" alt="MALVEKE PCB BACK" src="https://github.com/EstebanFuentealba/MALVEKE-Flipper-Zero/assets/442927/22507e53-0661-4570-bf73-8edbdc9fd350">  |
+|---|---|
+
