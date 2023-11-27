@@ -11,12 +11,10 @@ https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32
 
 5. With any text editor, open `C:\Users\<USERNAME>\AppDate\Local\Arduino15\packages\esp32\hardware\esp32\2.0.11\platform.txt` or `~/Library/Arduino15/packages/esp32/hardware/esp32/2.0.11/platform.txt`
 6. Add `-w` to the following compiler settings
-`
-build.extra_flags.esp32s2
-`
+- `build.extra_flags.esp32`
+- `build.extra_flags.esp32s2`
 7. Add `-zmuldefs` to the following compiler settings
-`
-compiler.c.elf.libs.esp32s2
-`
+- `compiler.c.elf.libs.esp32`
+- `compiler.c.elf.libs.esp32s2`
 
 <img width="417" alt="Captura de pantalla 2023-11-26 a la(s) 22 03 31" src="https://github.com/EstebanFuentealba/MALVEKE-Flipper-Zero/assets/442927/93084331-0a04-449f-9356-db1c0c8a90eb">
