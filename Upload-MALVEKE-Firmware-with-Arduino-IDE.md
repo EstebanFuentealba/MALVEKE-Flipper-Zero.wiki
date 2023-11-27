@@ -1,5 +1,5 @@
 # Arduino IDE Setup
-Follow this Instructions [Arduino IDE Setup](Arduino IDE Setup)
+Follow this Instructions [Arduino IDE Setup](Arduino_IDE_Setup)
 
 
 # Upload Firmware
