@@ -18,3 +18,5 @@ build.extra_flags.esp32s2
 `
 compiler.c.elf.libs.esp32s2
 `
+
+<img width="417" alt="Captura de pantalla 2023-11-26 a la(s) 22 03 31" src="https://github.com/EstebanFuentealba/MALVEKE-Flipper-Zero/assets/442927/93084331-0a04-449f-9356-db1c0c8a90eb">
