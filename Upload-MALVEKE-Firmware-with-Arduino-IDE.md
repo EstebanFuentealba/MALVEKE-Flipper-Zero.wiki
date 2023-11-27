@@ -1,3 +1,9 @@
+# Arduino IDE Setup
+Follow this Instructions [Arduino IDE Setup](Arduino IDE Setup)
+
+
+# Upload Firmware
+
 To upload firmware with Arduino IDE, follow these steps:
 
 1. First Clone repository `git clone https://github.com/EstebanFuentealba/MALVEKE-Flipper-Zero.git`
