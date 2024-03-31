@@ -51,7 +51,6 @@ Instructions: [Install Firmware MALVEKE](https://github.com/EstebanFuentealba/MA
 2. Connect the Cathode (GND) to pin 18 of the Flipper Zero.
 3. In the application, test each pin of the Game Boy cartridge connector (2-30) individually.
 4. If any pin fails to light up the LED, you should verify if the pad is properly soldered.
-1. Install MALVEKE Pin Test.fap
 
 [![Testing DIY - 03 (Hácelo vo mismo (KIT))](https://img.youtube.com/vi/lZkt-OWtBbs/0.jpg)](https://www.youtube.com/watch?v=lZkt-OWtBbs)
 
