@@ -38,7 +38,7 @@ For detailed soldering instructions you can check the following videos:
 
 
 
-### Install Firmware
+### Install Firmware DIY - 02 (Hácelo vo mismo (KIT))
 Instructions: [Install Firmware MALVEKE](https://github.com/EstebanFuentealba/MALVEKE-Flipper-Zero/blob/main/webinstaller/README.md)
 
 [![MALVEKE - Install Firmware DIY 02 (Hácelo vo mismo (KIT))](https://img.youtube.com/vi/bOY5ydkTDNk/0.jpg)](https://www.youtube.com/watch?v=bOY5ydkTDNk)
