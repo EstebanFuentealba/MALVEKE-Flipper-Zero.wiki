@@ -1,3 +1,3 @@
 #### User Manual
 - [First-steps](First‐steps)
-- [Assembly](Assembly)
+- [Assembly Soldering Testing](Assembly-Soldering-Testing)
