@@ -1,4 +1,4 @@
-## [Kit version (if you need to solder)](Assembly-Soldering-Testing#kit-version-if-you-need-to-solder)
+## [Kit version (if you need to solder)](Hácelo-vo-mismo-(KIT)-‐-Assembly-Soldering-Testing#kit-version-if-you-need-to-solder)
 
 If you purchased the "Do-It-Yourself Kit," you will need to follow these instructions. Check how it should look [here](Versions)
 
