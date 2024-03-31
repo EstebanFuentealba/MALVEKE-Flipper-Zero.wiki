@@ -1,3 +1,3 @@
 #### User Manual
 - [First-steps](First‐steps)
-- [Assembly Soldering Testing](Assembly-Soldering-Testing)
+- [Hácelo vo mismo(KIT) - Assembly Soldering Testing](Hácelo-vo-mismo-(KIT)-‐-Assembly-Soldering-Testing)
